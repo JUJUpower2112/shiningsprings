@@ -1,0 +1,12 @@
+# Shining Springs theme — Theme Check config
+# Extends Shopify's default checks, with two intentional exceptions:
+
+# Image dimensions are controlled by CSS (container aspect-ratios:
+# .ing-thumb, .recipe-photo, .ing-hero-media, .product-card), so explicit
+# intrinsic width/height attributes aren't needed to prevent layout shift.
+ImgWidthAndHeight:
+  enabled: false
+
+# Google Fonts (Fraunces + Inter) are loaded by design for the brand typography.
+RemoteAsset:
+  enabled: false

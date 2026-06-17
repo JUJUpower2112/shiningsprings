@@ -1,0 +1,23 @@
+<section class="section page-default">
+  <div class="wrap" style="max-width:760px;">
+    <h1 style="margin-bottom:1.5rem;">Your Cart</h1>
+    {%- if cart.item_count > 0 -%}
+      <form action="{{ routes.cart_url }}" method="post">
+        {%- for item in cart.items -%}
+          <div class="cart-item" style="margin-bottom:1.2rem;">
+            <div class="cart-item__img">{% if item.image %}<img src="{{ item.image | image_url: width: 160 }}" alt="{{ item.product.title | escape }}">{% endif %}</div>
+            <div class="cart-item__info">
+              <div class="cart-item__top"><span class="cart-item__title"><a href="{{ item.url }}">{{ item.product.title }}</a>{% unless item.variant_title == 'Default Title' %} <span class="cart-item__var">{{ item.variant_title }}</span>{% endunless %}</span></div>
+              <div class="cart-item__bottom"><span>Qty: {{ item.quantity }}</span><span class="cart-item__price">{{ item.final_line_price | money }}</span></div>
+            </div>
+          </div>
+        {%- endfor -%}
+        <div class="cart-subtotal" style="margin:1.5rem 0;"><span>Subtotal</span><span>{{ cart.items_subtotal_price | money }}</span></div>
+        <button type="submit" name="checkout" class="btn btn--clay">Checkout <span class="arrow">→</span></button>
+      </form>
+    {%- else -%}
+      <p style="color:var(--ink-soft);margin-bottom:1.5rem;">Your cart is empty.</p>
+      <a class="btn" href="{{ routes.root_url }}#products">Browse the blends <span class="arrow">→</span></a>
+    {%- endif -%}
+  </div>
+</section>
