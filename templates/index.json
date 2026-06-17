@@ -1,0 +1,357 @@
+{
+  "sections": {
+    "hero": {
+      "type": "hero",
+      "settings": {}
+    },
+    "welcome": {
+      "type": "welcome",
+      "settings": {}
+    },
+    "products": {
+      "type": "products",
+      "settings": {
+        "eyebrow": "Shop",
+        "heading": "Our Blends"
+      },
+      "blocks": {
+        "product_1": {
+          "type": "product",
+          "settings": {
+            "product": "moffee-adaptogenic-mushroom-drink",
+            "eyebrow": "our Flagship super blend",
+            "name": "MOFFEE",
+            "subtitle": "A powerful fusion of 8 adaptogenic mushrooms and 8 nourishing superfoods.",
+            "body": "<p>Moffee is an adaptogenic powerhouse — crafted to steady the nerves, energize the body, and bring calm, focused clarity. Why did we name it Moffee? Because Moffee does what coffee can’t: It’s nootropic. Nutrient-dense. Jitter-free.</p>",
+            "image_asset": "rn-image_picker_lib_temp_0c98b5c9-4134-4f38-a472-b3c53454c13a.png",
+            "tag": "Flagship",
+            "reverse": false
+          }
+        },
+        "product_2": {
+          "type": "product",
+          "settings": {
+            "product": "hot-chocolate-with-lions-mane-reishi-cordyceps",
+            "eyebrow": "Our Signature Hot Chocolate",
+            "name": "HOT CHOCO",
+            "subtitle": "Cacao. Reishi. Lion’s Mane. Cordyceps.",
+            "body": "<p>A rich, brain-boosting blend designed to nourish the body and calm the mind. Made with antioxidant-packed raw cacao and three potent adaptogenic mushrooms, this elixir supports focus, resilience, and grounded vitality — a soothing daily ritual to awaken and sustain your inner clarity</p>",
+            "image_asset": "hot-choco-cacao-chaga-cayenne.jpg",
+            "tag": "",
+            "reverse": true
+          }
+        },
+        "product_3": {
+          "type": "product",
+          "settings": {
+            "product": "chili-chaga",
+            "eyebrow": "Cacao with a Kick and Fungi Twist",
+            "name": "CHILI CHAGA",
+            "subtitle": "Cacao. Chaga. Cayenne. ",
+            "body": "<p>A bold, invigorating fusion of earthy Chaga mushroom, rich raw cacao, and a warming dash of cayenne. This fiery adaptogenic blend awakens circulation, boosts immunity, and kindles a deep inner heat — perfect for energizing chilly mornings or grounding evening rituals. A spicy, soul-stirring cup that blends ancient wisdom with modern vitality.</p>",
+            "image_asset": "choco-coco-cacao-chaga-coconut.jpg",
+            "tag": "",
+            "reverse": false
+          }
+        },
+        "product_4": {
+          "type": "product",
+          "settings": {
+            "product": "green-fusion-omega-3-d-tox-smoothie-mix",
+            "eyebrow": "Plant Power, Perfected. for juices and smoothies",
+            "name": "GREEN FUSION",
+            "subtitle": "A vibrant, detoxifying fusion of nature’s greenest powerhouses ",
+            "body": "<p>A sublime blend of spirulina, chlorella, hemp, pumpkin seed, and baobab. Rich in chlorophyll, minerals, and plant-based protein, Green Fusion supports cellular vitality, gentle cleansing, and sustained energy. Crafted to nourish from the inside out, this earthy blend is your daily reset for balance, strength, and glow.</p>",
+            "image_asset": "Green_Fusion_Alkalizing_Superfood_Blend.jpg",
+            "tag": "",
+            "reverse": true
+          }
+        }
+      },
+      "block_order": [
+        "product_1",
+        "product_2",
+        "product_3",
+        "product_4"
+      ]
+    },
+    "marquee": {
+      "type": "marquee",
+      "settings": {}
+    },
+    "fungi": {
+      "type": "ingredient-collection",
+      "settings": {
+        "eyebrow": "Wisdom Roots",
+        "heading": "Our Fungi Collection",
+        "anchor": "fungi",
+        "dark": true
+      },
+      "blocks": {
+        "ing_1": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "lions-mane-mushroom-brain-health-focus-shining-springs.jpg",
+            "name": "Lion's Mane",
+            "subtitle": "Cognitive Support",
+            "link": "/pages/lions-mane"
+          }
+        },
+        "ing_2": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "chaga-mushroom-antioxidant-adaptogen-shining-springs.jpg",
+            "name": "Chaga",
+            "subtitle": "Antioxidant Support",
+            "link": "/pages/chaga"
+          }
+        },
+        "ing_3": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "reishi-mushroom-calming-immune-tonic-spiritual-fungi-shining-springs.jpg",
+            "name": "Reishi",
+            "subtitle": "Sleep & Stress Balance",
+            "link": "/pages/reishi"
+          }
+        },
+        "ing_4": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "cordyceps_mushroom_sining_springs.jpg",
+            "name": "Cordyceps",
+            "subtitle": "Energy Booster",
+            "link": "/pages/cordyceps"
+          }
+        },
+        "ing_5": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "shiitake-mushroom-immunity-longevity-shining-springs.jpg",
+            "name": "Shiitake",
+            "subtitle": "Immunity & Heart Health",
+            "link": "/pages/shiitake"
+          }
+        },
+        "ing_6": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "maitake-mushrooms-immunity-balance-shining-springs.jpg",
+            "name": "Maitake",
+            "subtitle": "Digestive Support",
+            "link": "/pages/maitake"
+          }
+        },
+        "ing_7": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "turkey-tail-mushrooms-immune-microbiome-support-shining-springs.jpg",
+            "name": "Turkey Tail",
+            "subtitle": "Gut & Immune Balance",
+            "link": "/pages/turkey-tail"
+          }
+        },
+        "ing_8": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "agaricus-blazei-mushrooms-immune-support-shining-springs.jpg",
+            "name": "Agaricus Blazei",
+            "subtitle": "Immune Modulation",
+            "link": "/pages/agaricus-blazei"
+          }
+        }
+      },
+      "block_order": [
+        "ing_1",
+        "ing_2",
+        "ing_3",
+        "ing_4",
+        "ing_5",
+        "ing_6",
+        "ing_7",
+        "ing_8"
+      ]
+    },
+    "superfoods": {
+      "type": "ingredient-collection",
+      "settings": {
+        "eyebrow": "Wisdom Roots",
+        "heading": "Our Superfoods",
+        "anchor": "superfoods",
+        "dark": false
+      },
+      "blocks": {
+        "ing_1": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "lucuma-fruit-natural-sweetener-immune-boosting-superfood-shining-springs.jpg",
+            "name": "Lucuma",
+            "subtitle": "Anti-Aging Properties",
+            "link": "/pages/lucuma"
+          }
+        },
+        "ing_2": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "maca-root-adaptogen-energy-hormone-balance-shining-springs.jpg",
+            "name": "Maca",
+            "subtitle": "Libido & Fertility",
+            "link": "/pages/maca"
+          }
+        },
+        "ing_3": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "raw-cacao-beans-powder-antioxidant-superfood-mood-boosting-shining-springs.jpg",
+            "name": "Raw Cacao",
+            "subtitle": "Cardiovascular System Support",
+            "link": "/pages/raw-cacao"
+          }
+        },
+        "ing_4": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "ceylon-cinnamon-true-cinnamon-antioxidant-spice-shining-springs.jpg",
+            "name": "Cinnamon",
+            "subtitle": "Anti-Inflammatory",
+            "link": "/pages/cinnamon"
+          }
+        },
+        "ing_5": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "ashwagandha-root-adaptogen-shining-springs.jpg",
+            "name": "Ashwagandha",
+            "subtitle": "Cognitive Function",
+            "link": "/pages/ashwagandha"
+          }
+        },
+        "ing_6": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "brahmi-plant-memory-tonic-ayurvedic-herb-focus-shining-springs.jpg",
+            "name": "Brahmi",
+            "subtitle": "Antioxidant",
+            "link": "/pages/brahmi"
+          }
+        },
+        "ing_7": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "ginseng-root-energy-adaptogen-focus-traditional-medicine-shining-springs.jpg",
+            "name": "Ginseng",
+            "subtitle": "Anti-Inflammatory",
+            "link": "/pages/ginseng"
+          }
+        },
+        "ing_8": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "chicory-root-digestive-support-caffeine-free-prebiotic-shining-springs.jpg",
+            "name": "Chicory",
+            "subtitle": "Prebiotic & Immune Support",
+            "link": "/pages/chicory"
+          }
+        },
+        "ing_9": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "carob-pods-natural-sweetener-caffeine-free-cacao-alternative-shining-springs.jpg",
+            "name": "Carob",
+            "subtitle": "Caffeine-Free Antioxidant",
+            "link": "/pages/carob"
+          }
+        },
+        "ing_10": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "cayenne-pepper-powder-spice-shining-springs.jpg",
+            "name": "Cayenne",
+            "subtitle": "Circulation & Metabolism",
+            "link": "/pages/cayenne"
+          }
+        },
+        "ing_11": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "spirulina-blue-green-algae-superfood-shining-springs.jpg",
+            "name": "Spirulina",
+            "subtitle": "Protein & Detox Support",
+            "link": "/pages/spirulina"
+          }
+        },
+        "ing_12": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "chlorella-green-algae-superfood-detox-immune-boost-shining-springs.jpg",
+            "name": "Chlorella",
+            "subtitle": "Detox & Immune Boost",
+            "link": "/pages/chlorella"
+          }
+        },
+        "ing_13": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "baobab-fruit-superfood-vitamin-c-african-tree-shining-springs.jpg",
+            "name": "Baobab",
+            "subtitle": "Vitamin C & Gut Health",
+            "link": "/pages/baobab"
+          }
+        },
+        "ing_14": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "hemp-seeds-protein-rich-superfood-shining-spring.jpg",
+            "name": "Hemp Protein",
+            "subtitle": "Plant-based Protein & Omega-3s",
+            "link": "/pages/hemp-protein"
+          }
+        },
+        "ing_15": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "pumpkin-seeds-protein-zinc-magnesium-vegan-superfood-shining-springs.jpg",
+            "name": "Pumpkin Seed Protein",
+            "subtitle": "Protein & Mineral Support",
+            "link": "/pages/pumpkin-seed-protein"
+          }
+        },
+        "ing_16": {
+          "type": "ingredient",
+          "settings": {
+            "image_asset": "turmeric-root-organic-shining-springs.jpg",
+            "name": "Turmeric",
+            "subtitle": "Anti-Inflammatory & Joint Health",
+            "link": "/pages/turmeric"
+          }
+        }
+      },
+      "block_order": [
+        "ing_1",
+        "ing_2",
+        "ing_3",
+        "ing_4",
+        "ing_5",
+        "ing_6",
+        "ing_7",
+        "ing_8",
+        "ing_9",
+        "ing_10",
+        "ing_11",
+        "ing_12",
+        "ing_13",
+        "ing_14",
+        "ing_15",
+        "ing_16"
+      ]
+    }
+  },
+  "order": [
+    "hero",
+    "welcome",
+    "products",
+    "marquee",
+    "fungi",
+    "superfoods"
+  ]
+}

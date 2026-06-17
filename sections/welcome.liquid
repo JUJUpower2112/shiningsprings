@@ -1,0 +1,30 @@
+<section class="section welcome" id="welcome">
+  <div class="wrap welcome-grid">
+    <div class="welcome-text" data-reveal>
+      {% if section.settings.eyebrow != blank %}<span class="eyebrow">{{ section.settings.eyebrow | escape }}</span>{% endif %}
+      <h2>{{ section.settings.heading | escape }}</h2>
+      <div class="rule"></div>
+      <div class="rte">{{ section.settings.body }}</div>
+    </div>
+    <div class="welcome-media" data-reveal data-reveal-delay="2">
+      <div class="frame">
+        <img loading="lazy" decoding="async" src="{% if section.settings.image %}{{ section.settings.image | image_url: width: 1200 }}{% else %}{{ 'adaptogenic_mushrooms_banner.jpg' | asset_url }}{% endif %}" alt="{{ section.settings.heading | escape }}">
+      </div>
+      {% if section.settings.badge != blank %}<div class="leaf-badge">{{ section.settings.badge | escape }}</div>{% endif %}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Welcome",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Our Mission" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Welcome!" },
+    { "type": "richtext", "id": "body", "label": "Body", "default": "<p>We are the Shining Springs team. We love our planet and we also want to help you optimise your life. Our mission is to offer the finest in adaptogenic and wellbeing support drawn from nature and backed by experience. We combine adaptogenic mushrooms with nutrient-dense superfoods to create synergistic blends that support optimal physiological and cognitive function. Crafted through decades of expertise and easily integrated into your drinks, smoothies, or meals, we invite you to experience the powerful benefits of our formulations for comprehensive health and rejuvenation.</p>" },
+    { "type": "image_picker", "id": "image", "label": "Image (defaults to the bundled banner)" },
+    { "type": "text", "id": "badge", "label": "Badge text", "default": "Shining Springs" }
+  ],
+  "presets": [{ "name": "Welcome" }]
+}
+{% endschema %}

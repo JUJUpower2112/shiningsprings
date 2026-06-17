@@ -1,0 +1,17 @@
+{%- assign items = section.settings.items | split: ',' -%}
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    {%- for it in items -%}<span>{{ it | strip | escape }}</span>{%- endfor -%}
+    {%- for it in items -%}<span>{{ it | strip | escape }}</span>{%- endfor -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Marquee",
+  "settings": [
+    { "type": "textarea", "id": "items", "label": "Items (comma-separated)", "default": "Lion's Mane, Chaga, Reishi, Cordyceps, Shiitake, Maitake, Turkey Tail, Agaricus Blazei" }
+  ],
+  "presets": [{ "name": "Marquee" }]
+}
+{% endschema %}

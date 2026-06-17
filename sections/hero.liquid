@@ -1,0 +1,34 @@
+<section class="hero">
+  <div class="hero-media" style="background:#243024 url('{{ 'Reishi_Mushroom.webp' | asset_url }}') center/cover;">
+    <video poster="{% if section.settings.poster %}{{ section.settings.poster | image_url: width: 1600 }}{% else %}{{ 'hero-poster.jpg' | asset_url }}{% endif %}" autoplay muted loop playsinline preload="auto">
+      <source src="{{ 'hero-coffee.mp4' | asset_url }}" type="video/mp4">
+    </video>
+  </div>
+  <canvas class="hero-steam" aria-hidden="true"></canvas>
+  <div class="hero-content">
+    <h1 data-words>{{ section.settings.heading | escape }}</h1>
+    <div class="btn-row">
+      {% if section.settings.button1_label != blank %}<a class="btn" href="{{ section.settings.button1_link | default: '#products' }}">{{ section.settings.button1_label | escape }}</a>{% endif %}
+      {% if section.settings.button2_label != blank %}<a class="btn" href="{{ section.settings.button2_link | default: '#products' }}">{{ section.settings.button2_label | escape }}</a>{% endif %}
+    </div>
+  </div>
+  <a href="#welcome" class="scroll-cue" aria-label="Scroll down">
+    <span class="mouse"></span>
+    Scroll
+  </a>
+</section>
+
+{% schema %}
+{
+  "name": "Hero",
+  "settings": [
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Begin your Health Journey with Adaptogenic Mushroom blends" },
+    { "type": "text", "id": "button1_label", "label": "Button 1 label", "default": "SHOP" },
+    { "type": "url", "id": "button1_link", "label": "Button 1 link" },
+    { "type": "text", "id": "button2_label", "label": "Button 2 label", "default": "Explore the blends" },
+    { "type": "url", "id": "button2_link", "label": "Button 2 link" },
+    { "type": "image_picker", "id": "poster", "label": "Video poster image (optional fallback)" }
+  ],
+  "presets": [{ "name": "Hero" }]
+}
+{% endschema %}

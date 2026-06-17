@@ -1,0 +1,43 @@
+<section class="section collection{% if section.settings.dark %} collection--fungi{% endif %}"{% if section.settings.anchor != blank %} id="{{ section.settings.anchor }}"{% endif %}>
+  <div class="wrap">
+    <div class="collection-head" data-reveal>
+      {% if section.settings.eyebrow != blank %}<span class="eyebrow section-eyebrow">{{ section.settings.eyebrow | escape }}</span>{% endif %}
+      <h2>{{ section.settings.heading | escape }}</h2>
+    </div>
+    <div class="ing-grid">
+      {%- for block in section.blocks -%}
+        <a class="ing-card" href="{{ block.settings.link | default: '#' }}" data-reveal data-tilt="5" {{ block.shopify_attributes }}>
+          <div class="ing-thumb"><img loading="lazy" decoding="async" src="{% if block.settings.image %}{{ block.settings.image | image_url: width: 600 }}{% else %}{{ block.settings.image_asset | asset_url }}{% endif %}" alt="{{ block.settings.name | escape }}"></div>
+          <div class="ing-info"><h3>{{ block.settings.name | escape }}</h3>{% if block.settings.subtitle != blank %}<span class="ing-sub">{{ block.settings.subtitle | escape }}</span>{% endif %}<span class="ing-link">read more.. <span class="arrow">→</span></span></div>
+        </a>
+      {%- endfor -%}
+    </div>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Ingredient grid",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Wisdom Roots" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Our Collection" },
+    { "type": "text", "id": "anchor", "label": "Anchor id (e.g. fungi or superfoods)" },
+    { "type": "checkbox", "id": "dark", "label": "Dark (forest) background", "default": false }
+  ],
+  "max_blocks": 30,
+  "blocks": [
+    {
+      "type": "ingredient",
+      "name": "Ingredient",
+      "settings": [
+        { "type": "image_picker", "id": "image", "label": "Image (overrides default)" },
+        { "type": "text", "id": "image_asset", "label": "Default image filename (bundled asset)" },
+        { "type": "text", "id": "name", "label": "Name" },
+        { "type": "text", "id": "subtitle", "label": "Subtitle" },
+        { "type": "url", "id": "link", "label": "Page link" }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Ingredient grid" }]
+}
+{% endschema %}

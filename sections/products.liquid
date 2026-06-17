@@ -1,0 +1,71 @@
+<section class="section products" id="products">
+  <div class="wrap">
+    <div class="products-head center" data-reveal>
+      {% if section.settings.eyebrow != blank %}<span class="eyebrow section-eyebrow">{{ section.settings.eyebrow | escape }}</span>{% endif %}
+      <h2>{{ section.settings.heading | escape }}</h2>
+    </div>
+
+    {%- for block in section.blocks -%}
+      {%- assign prod = block.settings.product -%}
+      <article class="product{% if block.settings.reverse %} product--reverse{% endif %}" data-reveal {{ block.shopify_attributes }}>
+        <div class="product-visual">
+          <div class="product-blob"></div>
+          <div class="product-card" data-tilt="7">
+            {% if block.settings.tag != blank %}<span class="product-tag">{{ block.settings.tag | escape }}</span>{% endif %}
+            <img loading="lazy" decoding="async" src="{% if block.settings.image %}{{ block.settings.image | image_url: width: 1000 }}{% else %}{{ block.settings.image_asset | asset_url }}{% endif %}" alt="{{ block.settings.name | escape }}">
+          </div>
+        </div>
+        <div class="product-body">
+          {% if block.settings.eyebrow != blank %}<span class="eyebrow">{{ block.settings.eyebrow | escape }}</span>{% endif %}
+          <h3>{{ block.settings.name | escape }}</h3>
+          {% if block.settings.subtitle != blank %}<p class="sub">{{ block.settings.subtitle | escape }}</p>{% endif %}
+          <div class="rte">{{ block.settings.body }}</div>
+          {%- if prod -%}
+            <div class="buy">
+              {%- if prod.variants.size > 1 -%}
+                <div class="variant-select" role="group" aria-label="Choose size">
+                  {%- for v in prod.variants -%}
+                    <button type="button" class="variant-opt{% if forloop.first %} is-active{% endif %}" data-variant="{{ v.id }}"{% unless v.available %} disabled{% endunless %}>{{ v.title }} · {{ v.price | money }}</button>
+                  {%- endfor -%}
+                </div>
+                <button type="button" class="btn add-btn" data-add>Add to cart <span class="arrow">→</span></button>
+              {%- else -%}
+                <span class="price-tag">{{ prod.price | money }}</span>
+                <button type="button" class="btn add-btn" data-add data-variant="{{ prod.selected_or_first_available_variant.id }}"{% unless prod.available %} disabled{% endunless %}>Add to cart <span class="arrow">→</span></button>
+              {%- endif -%}
+            </div>
+          {%- endif -%}
+        </div>
+      </article>
+    {%- endfor -%}
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Products",
+  "settings": [
+    { "type": "text", "id": "eyebrow", "label": "Eyebrow", "default": "Shop" },
+    { "type": "text", "id": "heading", "label": "Heading", "default": "Our Blends" }
+  ],
+  "max_blocks": 12,
+  "blocks": [
+    {
+      "type": "product",
+      "name": "Product",
+      "settings": [
+        { "type": "product", "id": "product", "label": "Product (price + add-to-cart)" },
+        { "type": "text", "id": "eyebrow", "label": "Eyebrow" },
+        { "type": "text", "id": "name", "label": "Display name" },
+        { "type": "text", "id": "subtitle", "label": "Subtitle" },
+        { "type": "richtext", "id": "body", "label": "Description" },
+        { "type": "image_picker", "id": "image", "label": "Image (overrides default)" },
+        { "type": "text", "id": "image_asset", "label": "Default image filename (bundled asset)" },
+        { "type": "text", "id": "tag", "label": "Corner tag (e.g. Flagship)" },
+        { "type": "checkbox", "id": "reverse", "label": "Reverse layout", "default": false }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Products" }]
+}
+{% endschema %}

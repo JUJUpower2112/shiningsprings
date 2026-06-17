@@ -1,0 +1,29 @@
+{%- comment -%} Editable ingredient page: text lives in the page body. {%- endcomment -%}
+{%- assign hs = "lions-mane,chaga,reishi,cordyceps,shiitake,maitake,turkey-tail,agaricus-blazei,lucuma,maca,raw-cacao,cinnamon,ashwagandha,brahmi,ginseng,chicory,carob,cayenne,spirulina,chlorella,baobab,hemp-protein,pumpkin-seed-protein,turmeric" | split: "," -%}
+{%- assign imgs = "lions-mane-mushroom-brain-health-focus-shining-springs.jpg,chaga-mushroom-antioxidant-adaptogen-shining-springs.jpg,reishi-mushroom-calming-immune-tonic-spiritual-fungi-shining-springs.jpg,cordyceps_mushroom_sining_springs.jpg,shiitake-mushroom-immunity-longevity-shining-springs.jpg,maitake-mushrooms-immunity-balance-shining-springs.jpg,turkey-tail-mushrooms-immune-microbiome-support-shining-springs.jpg,agaricus-blazei-mushrooms-immune-support-shining-springs.jpg,lucuma-fruit-natural-sweetener-immune-boosting-superfood-shining-springs.jpg,maca-root-adaptogen-energy-hormone-balance-shining-springs.jpg,raw-cacao-beans-powder-antioxidant-superfood-mood-boosting-shining-springs.jpg,ceylon-cinnamon-true-cinnamon-antioxidant-spice-shining-springs.jpg,ashwagandha-root-adaptogen-shining-springs.jpg,brahmi-plant-memory-tonic-ayurvedic-herb-focus-shining-springs.jpg,ginseng-root-energy-adaptogen-focus-traditional-medicine-shining-springs.jpg,chicory-root-digestive-support-caffeine-free-prebiotic-shining-springs.jpg,carob-pods-natural-sweetener-caffeine-free-cacao-alternative-shining-springs.jpg,cayenne-pepper-powder-spice-shining-springs.jpg,spirulina-blue-green-algae-superfood-shining-springs.jpg,chlorella-green-algae-superfood-detox-immune-boost-shining-springs.jpg,baobab-fruit-superfood-vitamin-c-african-tree-shining-springs.jpg,hemp-seeds-protein-rich-superfood-shining-spring.jpg,pumpkin-seeds-protein-zinc-magnesium-vegan-superfood-shining-springs.jpg,turmeric-root-organic-shining-springs.jpg" | split: "," -%}
+{%- assign subs = "Cognitive Support,Antioxidant Support,Sleep & Stress Balance,Energy Booster,Immunity & Heart Health,Digestive Support,Gut & Immune Balance,Immune Modulation,Anti-Aging Properties,Libido & Fertility,Cardiovascular System Support,Anti-Inflammatory,Cognitive Function,Antioxidant,Anti-Inflammatory,Prebiotic & Immune Support,Caffeine-Free Antioxidant,Circulation & Metabolism,Protein & Detox Support,Detox & Immune Boost,Vitamin C & Gut Health,Plant-based Protein & Omega-3s,Protein & Mineral Support,Anti-Inflammatory & Joint Health" | split: "," -%}
+{%- assign lats = "Hericium erinaceus,Inonotus obliquus,Ganoderma lucidum,Cordyceps militaris,Lentinula edodes,Grifola frondosa,Trametes versicolor,Agaricus blazei Murill,Pouteria lucuma,Lepidium meyenii,Theobroma cacao,Cinnamomum verum,Withania somnifera,Bacopa monnieri,Panax ginseng,Cichorium intybus,Ceratonia siliqua,Capsicum annuum,Arthrospira platensis,Chlorella vulgaris,Adansonia digitata,Cannabis sativa,Cucurbita pepo,Curcuma longa" | split: "," -%}
+{%- assign idx = 0 -%}
+{%- for h in hs -%}{%- if h == page.handle -%}{%- assign idx = forloop.index0 -%}{%- break -%}{%- endif -%}{%- endfor -%}
+{%- assign back_href = "#superfoods" -%}{%- assign back_label = "Our Superfoods" -%}
+{%- if idx < 8 -%}{%- assign back_href = "#fungi" -%}{%- assign back_label = "The Fungi Collection" -%}{%- endif -%}
+
+<a href="{{ routes.root_url }}{{ back_href }}" class="back-link">&larr; {{ back_label }}</a>
+
+<section class="ing-hero">
+  <div class="ing-hero-media"><img src="{{ imgs[idx] | asset_url }}" alt="{{ page.title | escape }}"></div>
+  <div class="wrap ing-hero-content">
+    <span class="chip">{{ subs[idx] | escape }}</span>
+    <h1>{{ page.title | escape }}</h1>
+    <p class="latin">{{ lats[idx] | escape }}</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap ing-body">
+    {{ page.content }}
+    <p class="center" style="margin-top:2.5rem">
+      <a class="btn" href="{{ routes.root_url }}#products">Explore our blends <span class="arrow">→</span></a>
+    </p>
+  </div>
+</section>

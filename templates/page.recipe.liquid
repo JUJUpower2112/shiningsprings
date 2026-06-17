@@ -1,42 +1,16 @@
 <section class="recipe-hero">
   <span class="eyebrow">Recipe</span>
-  <h1 data-words>Green Fusion Glow Smoothie</h1>
+  <h1 data-words>{{ page.title }}</h1>
 </section>
 
 <div class="recipe-photo" data-reveal>
-  <img src="{{ 'green-fusion-smoothie.jpg' | asset_url }}" alt="Green Fusion Glow Smoothie in a tall glass garnished with cucumber and lemon">
+  <img src="{{ 'green-fusion-smoothie.jpg' | asset_url }}" alt="{{ page.title | escape }}">
 </div>
 
 <section class="section section--tight">
   <div class="wrap">
-    <div class="recipe-grid">
-      <div class="recipe-block" data-reveal>
-        <h2>Ingredients</h2>
-        <ul class="ingredient-list">
-          <li>🥬 1 tsp Green Fusion blend</li>
-          <li>🍌 1 ripe banana (for creaminess and potassium)</li>
-          <li>🥭 ½ cup frozen mango or pineapple (for tropical sweetness + vitamin C)</li>
-          <li>🥒 ½ cucumber, peeled (for hydration and freshness)</li>
-          <li>🌱 1 handful spinach or kale (optional – extra greens)</li>
-          <li>🥥 1 cup coconut water or almond milk (depending on mood: light or creamy)</li>
-          <li>🍋 Juice of ½ lemon (brightens flavor and supports digestion)</li>
-          <li>🧊 A few ice cubes</li>
-          <li>💧 Optional: 1 tsp chia seeds or hemp seeds for fiber and omega-3s</li>
-        </ul>
-      </div>
-
-      <div class="recipe-block" data-reveal data-reveal-delay="2">
-        <h2>Instructions</h2>
-        <ol class="step-list">
-          <li>Add all ingredients to a high-speed blender.</li>
-          <li>Blend until smooth and creamy (30–45 seconds).</li>
-          <li>Taste and adjust — add more lemon for zing, banana for sweetness, or milk to thin.</li>
-          <li>Pour into a glass and enjoy immediately!</li>
-        </ol>
-      </div>
-    </div>
-
-    <div class="recipe-cta" data-reveal>
+    {{ page.content }}
+    <div class="recipe-cta">
       <a class="btn btn--clay" href="/products/green-fusion-omega-3-d-tox-smoothie-mix">Buy Green Fusion <span class="arrow">→</span></a>
     </div>
   </div>
