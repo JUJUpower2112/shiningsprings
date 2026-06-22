@@ -575,14 +575,16 @@ body.cart-open .cart-drawer { transform: none; }
   .footer-brand { grid-column: 1 / -1; }
 }
 @media (max-width: 760px) {
-  .nav { position: fixed; inset: 0 0 0 auto; width: min(80vw, 340px); flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0.2rem; padding: 6rem 1.5rem 2rem; background: var(--paper); box-shadow: var(--shadow-lg); transform: translateX(100%); transition: transform 0.5s var(--ease); z-index: 90; }
+  .nav { position: fixed; inset: 0 0 0 auto; width: min(88vw, 360px); flex-direction: column; align-items: stretch; justify-content: flex-start; gap: 0.2rem; padding: 6rem 1.5rem 2rem; background: #FBF6EC; box-shadow: -8px 0 40px rgba(0,0,0,0.25); transform: translateX(100%); transition: transform 0.5s var(--ease); z-index: 90; }
   .nav-open .nav { transform: none; }
-  .nav a, .nav .menu-trigger { padding: 0.8rem 1rem; font-size: 1rem; }
+  .nav > a, .nav .menu-trigger { padding: 0.8rem 1rem; font-size: 1rem; }
+  /* High-contrast menu text on the opaque cream panel (explicit colour, no var dependency) */
+  .site-header .nav a:not(.nav-cta), .site-header .menu-trigger { color: #2F3D2F !important; text-shadow: none !important; }
   .nav a::after { display: none; }
   .submenu { position: static; opacity: 1; visibility: visible; transform: none; box-shadow: none; border: none; padding: 0 0 0 0.8rem; min-width: 0; background: transparent; }
   .nav-toggle { display: flex; z-index: 95; }
   .nav-cta { margin: 0.6rem 0 0; }
-  .nav-backdrop { position: fixed; inset: 0; background: rgba(20,26,20,0.4); opacity: 0; visibility: hidden; transition: opacity 0.4s ease; z-index: 80; }
+  .nav-backdrop { position: fixed; inset: 0; background: rgba(20,26,20,0.55); opacity: 0; visibility: hidden; transition: opacity 0.4s ease; z-index: 80; }
   .nav-open .nav-backdrop { opacity: 1; visibility: visible; }
 }
 @media (max-width: 540px) {
